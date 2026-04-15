@@ -3,9 +3,9 @@ A REST API that detects phishing URLs using heuristic analysis.
 
 ## Team Members
 - Developer 1 (main branch)
-- Developer 2 (feature/api)
-- Developer 3 (feature/model)
-- Developer 4 (feature/lib)
+- Developer 1 (feature/api)
+- Developer 1 (feature/model)
+- Developer 1 (feature/lib)
 
 ## Run Locally
 pip install -r requirements.txt
