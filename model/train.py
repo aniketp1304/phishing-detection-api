@@ -8,3 +8,4 @@ print("Sample dataset loaded.")
 for url, label in sample_urls:
     print(f"  [{label.upper()}] {url}")
 print("Model training simulation complete.")
+# Model v1.0 - accuracy benchmark by Dev3
