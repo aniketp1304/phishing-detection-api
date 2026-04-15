@@ -23,3 +23,4 @@ def predict_url(url):
     if features['keyword_count'] >= 2: score += 2
     if features['subdomain_count'] >= 3: score += 2
     return 'phishing' if score >= 5 else 'legitimate'
+# Extended keyword list - Dev4
